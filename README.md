@@ -8,9 +8,16 @@ This repository showcases my hands-on AWS projects, practical implementations, a
 
 ## AWS Projects
 
+
 ### 1. AWS IAM – Identity and Access Management
-- Hands-on project exploring AWS identity and access management.
-- Project documentation and implementation evidence included.
+
+- Created and managed IAM users.
+- Organized users into IAM groups.
+- Assigned permissions using IAM policies.
+- Configured Multi-Factor Authentication (MFA) for additional account security.
+- Configured account password requirements.
+- Used IAM Policy Simulator to evaluate allowed and denied actions.
+
 
 ### 2. Amazon S3 – Static Website Hosting
 - Created an Amazon S3 bucket.
